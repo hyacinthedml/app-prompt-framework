@@ -3,11 +3,25 @@ The core problem it solves: [One or two sentences. What pain exists in the marke
 The core insight / edge: [What does this app understand that others don't? What's the gap it exploits?]
 What it needs to do:
 [Describe the primary functions. Be specific about inputs, outputs, and the logic connecting them. For each major feature, explain what it does, what data it needs, and what the user sees or receives as a result.]
-The user experience and interface: [Describe the feeling and aesthetic. Not just colors — the energy of the product. How should someone feel using it? What does the layout prioritize?]
-Tech stack: [Frontend, backend, database, hosting, APIs, and any AI layers. If unknown, state what constraints exist — budget, solo builder, no-code preference, etc.]
-Build approach: [How will this be built? Solo or team? What's the methodology — staged builds, MVP first, full build? What are the non-negotiables vs nice-to-haves?]
-The end goal: [One paragraph. Not features — outcome. What does success look like for the person using this? What does it give them that they don't currently have?]
+The user experience and interface:
+[Describe the feeling and aesthetic. Not just colors — the energy of the product. How should someone feel using it? What does the layout prioritize?]
+Tech stack:
+[Frontend, backend, database, hosting, APIs, and any AI layers. If unknown, state what constraints exist — budget, solo builder, no-code preference, etc.]
+Build approach:
+[How will this be built? Solo or team? Staged builds or full build? What's the MVP and what comes after?]
+Constraints:
+[This is non-negotiable. State clearly:
 
+Budget limit (build cost + monthly running cost)
+Time limit (when does this need to work by)
+Skill level (complete beginner, some coding experience, etc.)
+Tooling limits (what you have access to, what you don't)
+Data/API limits (what sources are accessible, what's too expensive)
+Scope limits (what this app is NOT trying to do)
+Platform limits (mobile only, web only, desktop, etc.)]
+
+The end goal:
+[One paragraph. Not features — outcome. What does success look like for the person using this? What does it give them that they don't currently have?]
 
 
 
